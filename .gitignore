@@ -1,0 +1,26 @@
+@"
+# VS / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# EF local db files (if any)
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Rider/JetBrains
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
